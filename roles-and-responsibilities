@@ -1,0 +1,44 @@
+Daily Responsibilities of a DevOps Engineer
+Monitoring & Alerts
+	•	Check Grafana/Prometheus dashboards or any monitoring tool.
+	•	Verify cluster health (CPU, memory, disk usage).
+	•	Acknowledge alerts from Slack/Email/PagerDuty.
+2.    CI/CD Pipeline Health
+	•	Review Jenkins/GitHub Actions pipelines every morning.
+	•	Identify failed builds/deployments.
+	•	Restart/fix pipelines when developers face issues.
+3.    Code Deployment Support
+	•	Assist developers during deployments.
+	•	Validate Kubernetes/Docker deployments.
+	•	Rollback quickly if production issues arise.
+4.    Logs & Troubleshooting
+	•	Review logs of critical services (kubectl logs <pod-name>).
+	•	Troubleshoot pod crashes, config errors, or storage issues.
+	•	Provide quick fixes or workarounds.
+5.    Daily Scrum / Standup
+	•	Share yesterday’s updates.
+	•	Mention today’s planned tasks.
+	•	Raise blockers if any.
+6.     Collaboration with Teams
+	•	Work with Developers on build issues.
+	•	Support QA for staging environments.
+	•	Coordinate with Security for vulnerability fixes.
+7.    User / Access Management
+	•	Approve or create access to servers, repos, or clusters.
+	•	Review and update RBAC policies.
+8.    Ticket Handling
+	•	Check Jira/ServiceNow for assigned tickets.
+	•	Fix L2 issues (configs, restarts).
+	•	Escalate major infra changes to L3.
+9.     Backup & Recovery Validation
+	•	Verify daily DB and cluster backups.
+	•	Occasionally perform restore tests in non-prod.
+10.   Documentation & Knowledge Sharing
+	•	Update wiki with troubleshooting steps.
+	•	Document new automation scripts.
+	•	Share knowledge in Slack/Teams.
+⸻
+Joindevops Tip (Daily Routine)
+	•	Morning → Check cluster health & pipeline status.
+	•	Daytime → Work on tickets, deployments, and troubleshooting.
+	•	Evening → Update documentation & prepare for tomorrow.
